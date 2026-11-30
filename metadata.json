@@ -1,0 +1,6 @@
+{
+  "name": "ScholarDesk — Student Academic Dashboard",
+  "description": "An all-in-one academic planner with weekly timetable, assignment due-date tracker, live exam countdowns, attendance percentage calculator, and study reminders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
